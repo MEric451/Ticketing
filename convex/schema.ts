@@ -10,8 +10,10 @@ export default defineSchema({
         location: v.string(),
         eventDate: v.number(),
         price: v.number(),
+        // check
         totalTickets: v.number(),
         userId: v.string(),
+
         imageStorageId: v.optional(v.id("_storage")),
         is_cancelled: v.optional(v.boolean()),
     }),
