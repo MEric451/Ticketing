@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Summer Music Festival",
+    "description": "A three-day outdoor music festival featuring top artists",
+    "price": 150,
+    "totalTickets": 5000,
+    "location": "Central Park, New York",
+    "eventDate": 1719792000000,
+    "userId": "user123"
+  },
+  {
+    "name": "Tech Conference 2024",
+    "description": "Annual technology conference with industry leaders",
+    "price": 299,
+    "totalTickets": 1200,
+    "location": "Convention Center, San Francisco",
+    "eventDate": 1720396800000,
+    "userId": "user456"
+  },
+  {
+    "name": "Comedy Night Live",
+    "description": "Stand-up comedy show with famous comedians",
+    "price": 45,
+    "totalTickets": 300,
+    "location": "Comedy Club, Los Angeles",
+    "eventDate": 1721001600000,
+    "userId": "user789"
+  },
+  {
+    "name": "Food & Wine Expo",
+    "description": "Culinary experience with local chefs and wineries",
+    "price": 85,
+    "totalTickets": 800,
+    "location": "Exhibition Hall, Chicago",
+    "eventDate": 1721606400000,
+    "userId": "user101"
+  },
+  {
+    "name": "Art Gallery Opening",
+    "description": "Contemporary art exhibition opening night",
+    "price": 25,
+    "totalTickets": 150,
+    "location": "Modern Art Museum, Boston",
+    "eventDate": 1722211200000,
+    "userId": "user202"
+  },
+  {
+    "name": "Marathon Championship",
+    "description": "Annual city marathon with international participants",
+    "price": 75,
+    "totalTickets": 2500,
+    "location": "Downtown, Miami",
+    "eventDate": 1722816000000,
+    "userId": "user303"
+  },
+  {
+    "name": "Jazz Festival",
+    "description": "Weekend jazz festival in historic district",
+    "price": 120,
+    "totalTickets": 1800,
+    "location": "French Quarter, New Orleans",
+    "eventDate": 1723420800000,
+    "userId": "user404"
+  },
+  {
+    "name": "Gaming Convention",
+    "description": "Video game convention with tournaments and demos",
+    "price": 65,
+    "totalTickets": 3000,
+    "location": "Gaming Arena, Seattle",
+    "eventDate": 1724025600000,
+    "userId": "user505"
+  },
+  {
+    "name": "Fashion Week Showcase",
+    "description": "Designer fashion show featuring emerging talent",
+    "price": 200,
+    "totalTickets": 400,
+    "location": "Fashion District, New York",
+    "eventDate": 1724630400000,
+    "userId": "user606"
+  },
+  {
+    "name": "Outdoor Movie Night",
+    "description": "Classic movie screening under the stars",
+    "price": 15,
+    "totalTickets": 500,
+    "location": "Riverside Park, Portland",
+    "eventDate": 1725235200000,
+    "userId": "user707"
+  }
+]
